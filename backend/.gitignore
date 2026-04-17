@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# venv
+.venv/
+venv/
+
+# env files
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# local data (large)
+Testdata/
+
+# logs / temp
+*.log
+*.tmp
+
+
+# Alembic local config (方針次第: 追跡するなら消す)
+# alembic.ini
