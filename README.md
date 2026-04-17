@@ -165,7 +165,7 @@ The full analysis flow after starting the stack:
 
 > EDA must run before the problem draft step. The `session_id` returned by the EDA job is required by all subsequent analysis steps.
 
-For the complete step-by-step smoke test flow see [`docs/claude code/docs/development.md`](docs/claude%20code/docs/development.md#19-suggested-manual-smoke-test-flow).
+For the complete step-by-step smoke test flow see [`docs/development.md`](/docs/development.md#19-suggested-manual-smoke-test-flow).
 
 ---
 
@@ -173,12 +173,12 @@ For the complete step-by-step smoke test flow see [`docs/claude code/docs/develo
 
 | Document | Contents |
 |---|---|
-| [`docs/claude code/docs/api.md`](docs/claude%20code/docs/api.md) | Full API route reference |
-| [`docs/claude code/docs/architecture.md`](docs/claude%20code/docs/architecture.md) | System architecture and component design |
-| [`docs/claude code/docs/database.md`](docs/claude%20code/docs/database.md) | Database schema, table-by-table reference |
-| [`docs/claude code/docs/development.md`](docs/claude%20code/docs/development.md) | Local development guide, workflow, service layer notes |
-| [`docs/claude code/implementation-roadmap.md`](docs/claude%20code/implementation-roadmap.md) | Phase-by-phase implementation plan and current status |
-| [`docs/claude code/progress-log.md`](docs/claude%20code/progress-log.md) | Step-by-step record of completed implementation work |
+| [`/docs/api.md`](/docs/api.md) | Full API route reference |
+| [`/docs/architecture.md`](/docs/architecture.md) | System architecture and component design |
+| [`/docs/database.md`](/docs/database.md) | Database schema, table-by-table reference |
+| [`/docs/development.md`](/docs/development.md) | Local development guide, workflow, service layer notes |
+| [`/implementation-roadmap.md`](/docs/implementation-roadmap.md) | Phase-by-phase implementation plan and current status |
+| [`/progress-log.md`](/docs/progress-log.md) | Step-by-step record of completed implementation work |
 
 ---
 
@@ -216,4 +216,4 @@ These are current gaps in the implementation — acknowledged rather than hidden
 - **Use `service_authz.py`** for access control — do not add ad hoc ownership checks in routes
 - **LLM integration pattern** — LLM proposes structured JSON; system validates; user approves; system executes deterministically
 
-For a full breakdown of the development environment, service layer conventions, and analysis flow, see [`docs/claude code/docs/development.md`](docs/claude%20code/docs/development.md).
+For a full breakdown of the development environment, service layer conventions, and analysis flow, see [`/docs/development.md`](/docs/development.md).
